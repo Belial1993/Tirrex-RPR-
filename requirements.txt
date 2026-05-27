@@ -1,0 +1,45 @@
+# Tirrex RPR Dependencies
+
+# Core
+Python>=3.9
+
+# Security & Cryptography
+cryptography>=41.0.0
+pycryptodome>=3.18.0
+
+# Data handling
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Database
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# API & Web
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+requests>=2.31.0
+
+# Async
+aiohttp>=3.9.0
+aiofiles>=23.2.0
+
+# Monitoring & Logging
+python-json-logger>=2.0.7
+prometheus-client>=0.18.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# Code quality
+black>=23.11.0
+flake8>=6.1.0
+isort>=5.12.0
+mypy>=1.7.0
+
+# Documentation
+Sphinx>=7.2.0
+sphinx-rtd-theme>=2.0.0
